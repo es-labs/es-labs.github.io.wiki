@@ -42,7 +42,9 @@ Companion Projects:
 - Frontend Template & Sample App:
   - [https://github.com/es-labs/vue-antd-template]()
 - Reusable Components:
-  - [https://github.com/es-labs/jscommon]() reusable CJS and ESM codes
+  - [https://github.com/es-labs/jscommon]()
+    - reusable CJS and ESM codes
+    - tools such as DBdeploy
 - Python:
   - [https://github.com/ais-one/favv]() some of the API backend implemented in Python FastAPI
   - streamlit componennt examples

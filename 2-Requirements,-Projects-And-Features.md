@@ -1,3 +1,11 @@
+## General Requirements
+
+- git & IDE (e.g. vscode)
+- Node 18+ LTS
+- Npm 9+ (npm i -g npm@latest `to update`)
+- For Windows, **integrate bash shell to cmd shell** (when installing git), or use git-bash
+- Docker
+
 ## Projects & Features
 
 This Project
